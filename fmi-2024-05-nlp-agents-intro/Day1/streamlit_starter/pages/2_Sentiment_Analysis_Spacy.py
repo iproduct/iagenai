@@ -24,21 +24,23 @@ st.write("Enter some text, and the app will analyze whether the sentiment is Pos
 user_input = st.text_area("Enter your text here:")
 
 # Analyze sentiment if user input is provided
-if user_input:
-    # Process the text through spaCy NLP pipeline
-    doc = nlp(user_input)
-    
-    # Get the sentiment polarity
-    sentiment_polarity = doc._.blob.polarity
-    
-    # Determine the sentiment (positive, negative, or neutral)
-    if sentiment_polarity > 0:
-        sentiment_label = "Positive"
-    elif sentiment_polarity < 0:
-        sentiment_label = "Negative"
-    else:
-        sentiment_label = "Neutral"
+if st.button("Analyze Sentiment"):
+    if user_input:
+        # Perform sentiment analysis
+        # Process the text through spaCy NLP pipeline
+        doc = nlp(user_input)
 
-    # Display the sentiment and the polarity score
-    st.write(f"**Sentiment**: {sentiment_label}")
-    st.write(f"**Polarity Score**: {sentiment_polarity}")
+        # Get the sentiment polarity
+        sentiment_polarity = doc._.blob.polarity
+
+        # Determine the sentiment (positive, negative, or neutral)
+        if sentiment_polarity > 0:
+            sentiment_label = "Positive"
+        elif sentiment_polarity < 0:
+            sentiment_label = "Negative"
+        else:
+            sentiment_label = "Neutral"
+
+        # Display the sentiment and the polarity score
+        st.write(f"**Sentiment**: {sentiment_label}")
+        st.write(f"**Polarity Score**: {sentiment_polarity}")
