@@ -1,4 +1,5 @@
 import  matplotlib.pyplot as plt
+import numpy as np
 import tensorflow as tf
 import keras
 from keras.datasets import fashion_mnist, mnist
@@ -42,6 +43,24 @@ if __name__ == "__main__":
 
     train_ann(model, x_train, y_train, x_test, y_test, 10)
     test_ann(model, x_test, y_test)
+
+    grid_x = 8
+    grid_y = 3
+    plt.figure(figsize=(1 * grid_x, 2 * grid_y))
+    for y in range(grid_y):
+        for x in range(grid_x):
+            index = x + (grid_x * y)
+            plt_index = x + (grid_x * y)
+            plt.subplot(2 * grid_y, grid_x, 1 + plt_index)
+            img_index = index + 500
+            pred_data = np.reshape(x_test[img_index], (1, 28, 28, 1))
+            pred = model.predict(pred_data, verbose=0)
+            plt.imshow(np.reshape(x_test[img_index], (28, 28)), cmap='gray')
+            plt.xticks([], [])
+            plt.yticks([], [])
+            plt.title(str(np.argmax(pred)))
+    plt.tight_layout()
+    plt.show()
 
 
 

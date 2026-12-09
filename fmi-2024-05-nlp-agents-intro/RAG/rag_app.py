@@ -23,7 +23,7 @@ class AI():
 		context = ' '.join(res_db).replace("\n", " ")
 		return context
 
-	def respond(self, lst_messages, model="phi3", use_knowledge=False):
+	def respond(self, lst_messages, mo, use_knowledge=False):
 		q = lst_messages[-1]["content"]
 		context = self.query(q)
 

@@ -1,4 +1,6 @@
 import os
+
+import numpy as np
 # os.environ['KERAS_BACKEND'] = 'tensorflow' # OR 'torch'
 
 from keras import layers, backend
@@ -9,6 +11,8 @@ import tensorflow as tf
 import os
 import contextlib
 import datetime
+
+from matplotlib import pyplot as plt
 
 # @contextlib.contextmanager
 # def options(options):
@@ -65,4 +69,29 @@ if __name__ == '__main__':
     test_loss, test_acc = model.evaluate(test_images, test_labels)
     print(f'Test Accuracy: {test_acc}')
     print(f'Test Loss: {test_loss}')
+
+    # 1. Save weights after training
+    model.save_weights("emnist_cnn.weights.h5")
+
+    # 2. Load weights later (requires recreating the exact same architecture first)
+    model.load_weights("emnist_cnn.weights.h5")
+
+    grid_x = 8
+    grid_y = 3
+    plt.figure(figsize=(1 * grid_x, 2 * grid_y))
+    for y in range(grid_y):
+        for x in range(grid_x):
+            index = x + (grid_x * y)
+            plt_index = x + (grid_x * y)
+            plt.subplot(2 * grid_y, grid_x, 1 + plt_index)
+            img_index = index + 500
+            pred_data = np.reshape(test_images[img_index], (1, 28, 28, 1))
+            pred = model.predict(pred_data, verbose=0)
+            plt.imshow(np.reshape(test_images[img_index], (28, 28)), cmap='gray')
+            plt.xticks([], [])
+            plt.yticks([], [])
+            plt.title(str(np.argmax(pred)))
+    plt.tight_layout()
+    plt.show()
+
     print('Demo finished')
