@@ -11,6 +11,8 @@ import ollama  #0.5.0
 ## for app
 import streamlit as st #1.35.0
 
+model = "qwen3-vl"
+
 
 ######################## Backend ##############################
 class AI():
@@ -73,7 +75,7 @@ if txt := st.chat_input():
 
     ### AI responds with chat stream
     app["full_response"] = ""
-    st.chat_message("assistant", avatar="👾").write_stream( ai.respond(app["messages"]) )
+    st.chat_message("assistant", avatar="👾").write_stream( ai.respond(app["messages"], model) )
     app["messages"].append({"role":"assistant", "content":app["full_response"]})
     
     ### Show sidebar history
