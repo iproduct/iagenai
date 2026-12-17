@@ -1,0 +1,13 @@
+numpy<2
+pandas
+scikit-learn
+matplotlib
+networkx
+pillow
+torch
+transformers>=4.45,<5
+sentence-transformers>=3,<5
+chromadb>=0.5,<2
+faiss-cpu
+openai>=1
+jupyterlab

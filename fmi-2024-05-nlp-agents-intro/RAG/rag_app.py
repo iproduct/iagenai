@@ -12,6 +12,7 @@ import ollama  #0.5.0
 import streamlit as st #1.35.0
 
 model = "qwen3-vl"
+# model = "llama3.2"
 
 
 ######################## Backend ##############################
@@ -20,7 +21,7 @@ class AI():
 		db = chromadb.PersistentClient()
 		self.collection = db.get_or_create_collection("nvidia")
 
-	def query(self, q, top=10):
+	def query(self, q, top=20):
 		res_db = self.collection.query(query_texts=[q])["documents"][0][0:top]
 		context = ' '.join(res_db).replace("\n", " ")
 		return context
@@ -28,6 +29,7 @@ class AI():
 	def respond(self, lst_messages, mo, use_knowledge=False):
 		q = lst_messages[-1]["content"]
 		context = self.query(q)
+		print(context)
 
 		if use_knowledge:
 			prompt = "Give the most accurate answer using your knowledge and the folling additional information: \n"+context

@@ -3,6 +3,8 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/RAG/chroma/d3fbff88-c5a2-4426-8f1a-6e0b869b01ca" />
+      <excludeFolder url="file://$MODULE_DIR$/RAG/chroma/de571032-f413-4f7f-a2c3-ed6a3e0b3962" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
