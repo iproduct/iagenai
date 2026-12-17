@@ -162,3 +162,105 @@ cython_debug/
 #.idea/
 .venv/
 .venv
+
+# ==========================================
+# Project Specific (Data & Databases)
+# ==========================================
+data/
+**/data/
+chroma/
+**/chroma/
+chroma_db/
+**/chroma_db/
+dgraph/
+**/dgraph/
+*.sqlite3
+
+# ==========================================
+# PyCharm / JetBrains IDEs
+# ==========================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ==========================================
+# Python Bytecode & Caches
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Virtual Environments & Packaging
+# ==========================================
+venv/
+.venv/
+env/
+.env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==========================================
+# Machine Learning, Notebooks & Models
+# ==========================================
+.ipynb_checkpoints/
+models/
+checkpoints/
+weights/
+logs/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.safetensors
+*.bin
+*.ckpt
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
