@@ -1,0 +1,9 @@
+# local generated state and secrets
+.env
+.venv/
+.lab_state/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.rustfs_data/

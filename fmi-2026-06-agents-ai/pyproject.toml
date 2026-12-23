@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-local-lab"
+version = "0.2.0"
+description = "Local-first university labs: LangGraph, DSPy, SQLite memory, S3-compatible artifacts and local vision intake"
+requires-python = ">=3.11"
+authors = [{name="University lecture demo"}]
+dependencies = []
+
+[project.optional-dependencies]
+langgraph = ["langgraph>=1.0,<2.0", "langgraph-checkpoint-sqlite>=3.0,<4.0"]
+dspy = ["dspy>=3.0,<4.0"]
+web = ["streamlit>=1.40,<2.0"]
+s3 = ["boto3>=1.34,<2.0"]
+vision = ["Pillow>=10.3,<13.0"]
+search = ["ddgs>=9,<11"]
+mcp = ["mcp[cli]>=2,<3"]
+research = ["ddgs>=9,<11", "mcp[cli]>=2,<3"]
+all = ["streamlit>=1.40,<2.0", "langgraph>=1.0,<2.0", "langgraph-checkpoint-sqlite>=3.0,<4.0", "dspy>=3.0,<4.0", "boto3>=1.34,<2.0", "Pillow>=10.3,<13.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
