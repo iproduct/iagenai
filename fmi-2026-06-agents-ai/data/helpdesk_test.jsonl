@@ -1,0 +1,6 @@
+{"ticket":"Public API outage affecting all customers in production.","priority":"high"}
+{"ticket":"The database refuses connections for everyone.","priority":"high"}
+{"ticket":"An instructor cannot open the course portal on their laptop.","priority":"medium"}
+{"ticket":"One user reports periodic Wi-Fi disconnections.","priority":"medium"}
+{"ticket":"Please add screenshots to the wiki next week.","priority":"low"}
+{"ticket":"Change the dashboard footer text.","priority":"low"}

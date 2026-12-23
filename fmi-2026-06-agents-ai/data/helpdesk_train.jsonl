@@ -1,0 +1,15 @@
+{"ticket":"Production website inaccessible for all staff; checkout fails.","priority":"high"}
+{"ticket":"Database primary reports disk full and writes are blocked.","priority":"high"}
+{"ticket":"All users cannot sign in after a security update.","priority":"high"}
+{"ticket":"Ransomware warning on shared file server, files unreadable.","priority":"high"}
+{"ticket":"Payroll API returns 500 for every request.","priority":"high"}
+{"ticket":"Meeting room projector fails during a scheduled lecture.","priority":"medium"}
+{"ticket":"One employee cannot access internal wiki while others can.","priority":"medium"}
+{"ticket":"Scheduled nightly import failed for one business report.","priority":"medium"}
+{"ticket":"Research lab printer intermittently jams.","priority":"medium"}
+{"ticket":"VPN occasionally disconnects for a single user.","priority":"medium"}
+{"ticket":"Please update the wording on the documentation landing page.","priority":"low"}
+{"ticket":"Request a second monitor for next semester.","priority":"low"}
+{"ticket":"Can we change the color of a dashboard legend?", "priority":"low"}
+{"ticket":"Add a new FAQ entry when the team has time.","priority":"low"}
+{"ticket":"Schedule onboarding walkthrough next month.","priority":"low"}
